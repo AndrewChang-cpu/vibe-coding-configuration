@@ -1,7 +1,7 @@
 {
   "description": "Keep the Obsidian Codex plugin updated",
   "hooks": {
-    "UserPromptSubmit": [
+    "SessionStart": [
       {
         "hooks": [
           {
