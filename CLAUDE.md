@@ -31,3 +31,7 @@ Quiet failures, warning-only failures, swallowed command errors, or optional han
 Testing should not be done in this repository.
 
 Do not add repo-local test suites or test commands here. Verification should be handled outside this repository or through the downstream setup/plugin flow after changes are pushed.
+
+## Decision CSVs
+
+`gsd-improvements.csv` and `ecc-improvements.csv` are the source of truth for GSD and ECC integration decisions. After any agreed change to scope, items or implementation, update the matching CSV before moving on.
