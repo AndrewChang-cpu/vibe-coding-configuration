@@ -21,3 +21,4 @@ fi
 
 echo "🧪 New Python file: $BASENAME — if this contains business logic, write the test first (RED phase) before implementing. Use /vibe:tdd or follow the TDD skill."
 exit 0
+FF
